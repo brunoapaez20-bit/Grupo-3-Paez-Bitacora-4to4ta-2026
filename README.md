@@ -1,2 +1,1 @@
-# Grupo-3-Paez-Bitacora-4to4ta-2026
-Bitácoras de mi trabajo en el proyecto final de la materia Proyecto Informático 1
+hoy deci investigar sobre como podria hacer que funcione el proyecto de mi grupo, pense si podria llevar mi bicicleta o un auto a control remoto y inventige cuales serian los componentes que usariamos ymañana consultare con el profesor sobre si ciertos componentes los vamos a tener como trabajo practico.   
