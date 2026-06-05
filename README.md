@@ -1,2 +1,1 @@
-# Grupo-3-Paez-Bitacora-4to4ta-2026
-Bitácoras de mi trabajo en el proyecto final de la materia Proyecto Informático 1
+hoy junto con mis compañeros hicimos un trabajo que trataba de hacer una demostracion del componente que utilizaremos y mostramos que nuestra componente seria el sensor de ultra sonido y le dimos la tarea a joaqui que suba todo el contenido del proyecto final
