@@ -1,2 +1,2 @@
-# Grupo-3-Paez-Bitacora-4to4ta-2026
-Bitácoras de mi trabajo en el proyecto final de la materia Proyecto Informático 1
+el dia de la fecha mis compañeros y yo comenzamos a hacer nuestra primera entrega del proyecto final
+
